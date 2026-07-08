@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-hand: "Kalam", cursive;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #e7b531;
+  color: #242019;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f0e4;
+}
+::-webkit-scrollbar-thumb {
+  background: #dcd2b8;
+  border-radius: 6px;
+}
+
+:focus-visible {
+  outline: 2px solid #1f6f63;
+  outline-offset: 2px;
+}
+
+body {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.14  0 0 0 0 0.12  0 0 0 0 0.1  0 0 0 0.035 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.highlight {
+  background-image: linear-gradient(transparent 60%, rgba(231, 181, 49, 0.55) 60%);
+  padding: 0 2px;
+}
+
+.highlight-teal {
+  background-image: linear-gradient(transparent 62%, rgba(31, 111, 99, 0.28) 62%);
+  padding: 0 2px;
+}
+
+.tape {
+  position: absolute;
+  background: rgba(231, 181, 49, 0.35);
+  border: 1px solid rgba(36, 32, 25, 0.06);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up {
+  animation: fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
