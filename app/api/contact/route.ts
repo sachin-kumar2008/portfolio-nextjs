@@ -43,3 +43,4 @@ console.log("Insert Result:", result);
 
     return NextResponse.json({ success: false, message }, { status: 500 });
   }
+}
